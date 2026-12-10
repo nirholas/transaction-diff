@@ -4,7 +4,7 @@ Transaction Diff (the `transaction-diff` repository) is a static browser tool th
 
 Open it at https://nirholas.github.io/transaction-diff/. Everything runs in your browser: no server, no account, no analytics, no key custody.
 
-Despite the name, it diffs nothing. It does not read a transaction, compare legacy, v0 and v1 plans, or compare any two inputs: there is one text box and one JSON output, and the string `v0` does not appear in the code. The legacy figure in the meter is the same JSON size divided by 1,232 with a fixed 220-byte allowance, not a second plan. Numbers such as `payloadBytes=2800` are echoed into the JSON as text and never used in a calculation.
+Despite the name, it diffs nothing. It does not read a transaction, compare legacy, v0 and v1 plans, or compare any two inputs: there is one text box and one JSON output, and nothing in the code models v0 (the word appears only in the unused product tagline). The legacy figure in the meter is the same JSON size divided by 1,232 with a fixed 220-byte allowance, not a second plan. Numbers such as `payloadBytes=2800` are echoed into the JSON as text and never used in a calculation.
 
 ## What it does
 
