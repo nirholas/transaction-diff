@@ -2,7 +2,7 @@
   "slug": "transaction-diff",
   "name": "Transaction Diff",
   "kind": "tooling",
-  "description": "Compare legacy, v0, and v1 transaction plans field by field and byte by byte.",
+  "description": "Static browser tool that wraps transaction resource numbers (bytes, accounts, instructions, compute units) in a SHA-256 hashed JSON envelope with a fixed Solana v1 transactionConfig block and a 4,096-byte meter. It does not diff or decode transactions and has no v0 model.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
